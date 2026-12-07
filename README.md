@@ -59,9 +59,11 @@ A website for the IT Department's student club. It has events, news, members, a 
 Requirements: **Node.js 20 or newer**.
 
 ```bash
-cd club-portal
-npm install        # first time only
-npm run dev        # start the dev server at http://localhost:3000
+git clone https://github.com/Rayyannabil/batu-tech-club-portal.git
+cd batu-tech-club-portal
+npm install
+# put .env.local here (ask the team lead for it; see section 3)
+npm run dev        # open http://localhost:3000
 ```
 
 Other commands:
