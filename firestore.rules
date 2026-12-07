@@ -1,0 +1,44 @@
+rules_version = '2';
+
+// Security rules for Cloud Firestore.
+// Paste these in: Firebase Console -> Firestore Database -> Rules -> Publish.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- Event registrations ----------
+    // Document id = "<eventId>__<email>", so one email can register once per event.
+    match /registrations/{registrationId} {
+      // Anyone (signed in or guest) can register, with basic validation.
+      // `uid` must be null for guests, or the signed-in user's own id.
+      allow create: if request.resource.data.keys().hasAll(
+                          ['fullName', 'studentId', 'email', 'phone', 'department', 'level', 'eventId', 'reference'])
+                    && request.resource.data.fullName is string
+                    && request.resource.data.fullName.size() >= 3
+                    && request.resource.data.email is string
+                    && request.resource.data.notes.size() <= 500
+                    && (request.resource.data.uid == null
+                        || (request.auth != null && request.resource.data.uid == request.auth.uid));
+
+      // Users can only see and cancel their own registrations.
+      allow read, delete: if request.auth != null && resource.data.uid == request.auth.uid;
+
+      // Registrations can never be edited or overwritten (prevents duplicates).
+      allow update: if false;
+    }
+
+    // ---------- Contact form messages ----------
+    match /messages/{messageId} {
+      allow create: if request.resource.data.name is string
+                    && request.resource.data.email is string
+                    && request.resource.data.message is string
+                    && request.resource.data.message.size() <= 1000;
+      allow read, update, delete: if false; // read them from the Firebase Console
+    }
+
+    // ---------- Newsletter subscribers ----------
+    match /subscribers/{subscriberId} {
+      allow create: if request.resource.data.email is string;
+      allow read, update, delete: if false;
+    }
+  }
+}

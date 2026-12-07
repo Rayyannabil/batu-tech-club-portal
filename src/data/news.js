@@ -1,0 +1,93 @@
+/** Sample news articles. `body` is a list of paragraphs. */
+const news = [
+  {
+    slug: "ai-hackathon-registration-open",
+    category: "announcement",
+    featured: true,
+    date: "2026-12-01",
+    image: "/images/hackathon-hall.webp",
+    readMinutes: 3,
+    author: "Media Committee",
+    title: "Registration is open for the BATU AI Hackathon 2027",
+    excerpt: "Our biggest event of the year returns in February with industry challenges, mentors and prizes.",
+    body: [
+      "The BATU AI Hackathon returns on 12–13 February 2027 in the Main Hall. For 36 hours, teams of three to five students will design and build AI-powered solutions to challenges proposed by our industry partners.",
+      "This year's tracks are predictive maintenance for factory machines, forecasting energy consumption on campus, and automatic quality inspection using computer vision. Each team will be paired with a mentor from the faculty or industry.",
+      "The top three teams will receive cash prizes and fast-track interviews for summer internships. Participation is free, meals are provided, and students from every department are welcome — not just IT.",
+      "Seats are limited to 120 participants, so register early through the Events page.",
+    ],
+  },
+  {
+    slug: "team-qualifies-ecpc",
+    category: "achievement",
+    date: "2026-11-28",
+    image: "/images/team-laptops.webp",
+    readMinutes: 2,
+    author: "Media Committee",
+    title: "Club team qualifies for the national programming contest finals",
+    excerpt: "Three of our members ranked among the top teams in the regional round.",
+    body: [
+      'Congratulations to team "Null Pointers" — Ahmed Tarek, Salma Hassan and Kareem Mostafa — for qualifying for the finals of the Egyptian Collegiate Programming Contest after an excellent performance in the regional round.',
+      "The team solved seven of eleven problems in five hours. They trained weekly with the club's problem-solving sessions since the start of the semester.",
+      "Problem-solving sessions are open to all members every Tuesday at 2 PM in Lab 204.",
+    ],
+  },
+  {
+    slug: "ui-ux-talk-recap",
+    category: "recap",
+    date: "2026-11-23",
+    image: "/images/workshop-talk.webp",
+    readMinutes: 2,
+    author: "Media Committee",
+    title: "Recap: Designing for Humans",
+    excerpt: "76 students joined our UI/UX talk and redesigned a real app screen live.",
+    body: [
+      "Product designer Nour El-Din Fathy walked us through the principles behind interfaces that feel effortless: clear hierarchy, consistent patterns and designing for accessibility from the start.",
+      "The highlight was a live redesign of a university registration screen suggested by the audience. Slides and resources are available from the Media Committee.",
+    ],
+  },
+  {
+    slug: "python-workshop-recap",
+    category: "recap",
+    date: "2026-11-07",
+    image: "/images/pair-coding.webp",
+    readMinutes: 2,
+    author: "AI & Data Committee",
+    title: "40 students wrote their first Python program",
+    excerpt: "Our beginners workshop was fully booked — here's what we covered and what comes next.",
+    body: [
+      "The Python for Absolute Beginners workshop filled all 40 seats within two days. Participants installed Python, learned variables, conditions, loops and functions, and finished by building a grade calculator.",
+      "Because of the demand, the AI & Data Committee will run a follow-up workshop on data analysis with Python next semester.",
+    ],
+  },
+  {
+    slug: "new-board-2026",
+    category: "announcement",
+    date: "2026-10-15",
+    image: "/images/study-group.webp",
+    readMinutes: 2,
+    author: "Club board",
+    title: "Meet the 2026/2027 club board",
+    excerpt: "A new executive board and six committee heads take over for this academic year.",
+    body: [
+      "After the elections held in early October, the new executive board is led by Omar Khaled as president and Nada Ibrahim as vice president.",
+      "The board's priorities this year are more hands-on workshops, stronger ties with industry and more opportunities for first-year students. You can meet the whole team on the Members page.",
+    ],
+  },
+  {
+    slug: "welcome-day-recap",
+    category: "recap",
+    date: "2026-10-10",
+    image: "/images/audience.webp",
+    readMinutes: 1,
+    author: "Media Committee",
+    title: "230 students at Welcome Day 2026",
+    excerpt: "Thank you for a record turnout at our yearly kickoff event.",
+    body: [
+      "Welcome Day 2026 brought together 230 students in the University Theatre. Visitors explored the committee booths, signed up for upcoming workshops and competed in a live tech quiz.",
+      "Congratulations to the quiz winners, and welcome to all our new members!",
+    ],
+  },
+];
+
+export default news;
